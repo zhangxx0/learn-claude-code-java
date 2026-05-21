@@ -1,0 +1,15 @@
+server:
+  port: 8080
+  error:
+    include-message: always
+    include-stacktrace: always
+    include-exception: true
+
+spring:
+  application:
+    name: learn-claude-code-web
+
+logging:
+  level:
+    com.learn.web: DEBUG
+    org.springframework.web: DEBUG
